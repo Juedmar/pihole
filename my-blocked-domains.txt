@@ -128,7 +128,6 @@ livechatinc.com
 # SAMSUNG STORE & STUFF
 # ===============
 api.mop.apps.samsung.com
-cl-odc.samsungapps.com
 ers.samsungcloud.com
 hp-ir.glb.samsungmilkradio.com
 img.samsungapps.com
@@ -139,6 +138,7 @@ us-auth2.samsungosp.com
 vas.samsungapps.com
 # SAMSUNG SMART THINGS - UNBLOCK!
 # api.samsungcloud.com
+# cl-odc.samsungapps.com
 # play.samsungcloud.com
 # sdk.pushmessage.samsung.com
 #
