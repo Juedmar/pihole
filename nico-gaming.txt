@@ -166,3 +166,24 @@ modrinth.com
 pcgamesn.com
 roblox.com
 sentry.io
+# ===============
+# MORE STUFF 2026
+# ===============
+api.steampowered.com
+cache2-scl1.steamcontent.com
+client-update.fastly.steamstatic.com
+disabled.invalid
+discord.com
+ext1-eze1.steamserver.net
+ext1-scl1.steamserver.net
+gateway.discord.gg
+images-ext-1.discordapp.net
+media.discordapp.net
+lancache.steamcontent.com
+p2p-scl1.discovery.steamserver.net
+sdkopmetrics-us.dsp-api.moloco.com
+shared.fastly.steamstatic.com
+status.discord.com
+store.fastly.steamstatic.com
+steamcommunity.com
+telemetry.tk0x1.com

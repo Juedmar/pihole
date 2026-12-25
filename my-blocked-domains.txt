@@ -127,19 +127,20 @@ livechatinc.com
 # ===============
 # SAMSUNG STORE & STUFF
 # ===============
-api.samsungcloud.com
 api.mop.apps.samsung.com
 cl-odc.samsungapps.com
 ers.samsungcloud.com
 hp-ir.glb.samsungmilkradio.com
 img.samsungapps.com
-play.samsungcloud.com
 resource.samsungcloud.com
-sdk.pushmessage.samsung.com
 samsungnewsapi.picks.my
 terms.samsungconsent.com
 us-auth2.samsungosp.com
 vas.samsungapps.com
+# SAMSUNG SMART THINGS - UNBLOCK!
+# api.samsungcloud.com
+# play.samsungcloud.com
+# sdk.pushmessage.samsung.com
 #
 # ===============
 # Samsung S6:
